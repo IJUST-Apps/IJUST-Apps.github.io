@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IJUST-Apps — Free, Open-Source Windows Utilities</title>
-  <meta name="description" content="Creating free, open-source Windows apps — just the utilities you need. Zero bloatware, zero ads, zero telemetry, 100% locally executed." />
+  <title>IJUST-Apps — Free, Open-Source Desktop Utilities</title>
+  <meta name="description" content="Creating free, open-source desktop apps — just the utilities you need. Zero bloatware, zero ads, zero telemetry, 100% locally executed." />
 
   <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -259,7 +259,7 @@
       <!-- Brand Banner Pill -->
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium accent-pill">
         <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
-        <span>OPEN-SOURCE WINDOWS UTILITIES &bull; ZERO BLOATWARE</span>
+        <span>OPEN-SOURCE UTILITIES &bull; ZERO BLOATWARE</span>
       </div>
 
       <!-- High-Contrast Brand Title -->
@@ -276,7 +276,7 @@
 
       <!-- Summarized About Statement -->
       <p class="text-base sm:text-lg leading-relaxed max-w-2xl mx-auto" style="color: var(--text-secondary);">
-        Creating <strong style="color: var(--text-primary);">free, open-source Windows apps</strong> built for speed and simplicity.
+        Creating <strong style="color: var(--text-primary);">free, open-source apps</strong> built for speed and simplicity.
         <span style="color: var(--text-primary);">No bloatware, no ads, no background resource eaters</span> — 100% locally executed software under <span class="font-mono text-sm underline decoration-dotted">GPL-3.0</span>.
       </p>
 
@@ -302,15 +302,20 @@
 
       <!-- Primary Hero CTAs for Immediate Access -->
       <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-        <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer"
           class="accent-btn px-6 py-3.5 rounded-xl text-sm sm:text-base flex items-center gap-2 shadow-lg">
           <i data-lucide="download" class="w-4 h-4"></i>
           Download JustUninstallApps
         </a>
-        <a href="#available"
+        <a href="https://github.com/IJUST-Apps/JustUninstallApps" target="_blank" rel="noopener noreferrer"
           class="px-5 py-3.5 rounded-xl theme-card text-sm sm:text-base font-semibold flex items-center gap-2">
+          <i data-lucide="github" class="w-4 h-4" style="color: var(--accent);"></i>
+          GitHub Repository
+        </a>
+        <a href="#available"
+          class="px-4 py-3.5 rounded-xl theme-card text-sm sm:text-base font-semibold flex items-center gap-2">
           <i data-lucide="layers" class="w-4 h-4" style="color: var(--accent);"></i>
-          Explore Release Details
+          App Details
         </a>
       </div>
     </section>
@@ -413,47 +418,61 @@
             </div>
 
             <p class="text-sm sm:text-base leading-relaxed" style="color: var(--text-secondary);">
-              A fast, lightweight, open-source Windows application uninstaller built to remove unwanted programs cleanly without heavy background daemons, telemetry, or bloated interfaces. Designed to do one job reliably and get out of your way.
+              More than just a lightweight uninstaller—built as an all-in-one instant system cleanup toolkit. Remove unwanted programs cleanly and reclaim disk space or memory in a single click, with zero background services or bloat.
             </p>
 
-            <!-- Feature Grid -->
+            <!-- Feature Grid: Real Capabilities & Direct Action Tools -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-              <div class="p-3 rounded-xl theme-elevated flex items-start gap-2.5">
-                <i data-lucide="zap" class="w-4 h-4 mt-0.5 shrink-0" style="color: var(--accent);"></i>
+              <div class="p-3.5 rounded-xl theme-elevated flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 mt-0.5" style="background-color: var(--accent-soft); color: var(--accent);">
+                  <i data-lucide="trash-2" class="w-4 h-4"></i>
+                </div>
                 <div>
-                  <div class="font-semibold">Instant &amp; Lightweight</div>
-                  <div class="text-xs" style="color: var(--text-secondary);">Launches immediately with minimal RAM and CPU footprint.</div>
+                  <div class="font-semibold">Smart App Uninstaller</div>
+                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Fast search, instant filtering, and clean removal of unwanted desktop software without leftover bloat.</div>
                 </div>
               </div>
-              <div class="p-3 rounded-xl theme-elevated flex items-start gap-2.5">
-                <i data-lucide="trash-2" class="w-4 h-4 mt-0.5 shrink-0" style="color: var(--accent);"></i>
+
+              <div class="p-3.5 rounded-xl theme-elevated flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 mt-0.5" style="background-color: var(--accent-soft); color: var(--accent);">
+                  <i data-lucide="zap" class="w-4 h-4"></i>
+                </div>
                 <div>
-                  <div class="font-semibold">Clean App Removal</div>
-                  <div class="text-xs" style="color: var(--text-secondary);">Streamlined workflow to uninstall desktop apps without clutter.</div>
+                  <div class="font-semibold flex items-center gap-1.5">
+                    <span>1-Click Junk &amp; RAM Cleanup</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 rounded accent-pill">1-CLICK</span>
+                  </div>
+                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Combines both direct action buttons in one toolkit: instant system junk/temp file purge and direct RAM memory optimization in a single click.</div>
                 </div>
               </div>
-              <div class="p-3 rounded-xl theme-elevated flex items-start gap-2.5">
-                <i data-lucide="hard-drive" class="w-4 h-4 mt-0.5 shrink-0" style="color: var(--accent);"></i>
+
+              <div class="p-3.5 rounded-xl theme-elevated flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 mt-0.5" style="background-color: var(--accent-soft); color: var(--accent);">
+                  <i data-lucide="palette" class="w-4 h-4"></i>
+                </div>
                 <div>
-                  <div class="font-semibold">100% Offline &amp; Local</div>
-                  <div class="text-xs" style="color: var(--text-secondary);">No internet connection required; zero user data ever leaves your PC.</div>
+                  <div class="font-semibold">Customizable Themes &amp; Modern UI</div>
+                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Clean, responsive dark/light interface with customizable color themes designed for clarity and zero clutter.</div>
                 </div>
               </div>
-              <div class="p-3 rounded-xl theme-elevated flex items-start gap-2.5">
-                <i data-lucide="file-code-2" class="w-4 h-4 mt-0.5 shrink-0" style="color: var(--accent);"></i>
+
+              <div class="p-3.5 rounded-xl theme-elevated flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 mt-0.5" style="background-color: var(--accent-soft); color: var(--accent);">
+                  <i data-lucide="shield-check" class="w-4 h-4"></i>
+                </div>
                 <div>
-                  <div class="font-semibold">Open Source (GPL-3.0)</div>
-                  <div class="text-xs" style="color: var(--text-secondary);">Full source code auditable on GitHub by anyone.</div>
+                  <div class="font-semibold">100% Local &amp; GPL-3.0</div>
+                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Runs completely offline with zero background services, zero telemetry, and open-source transparency.</div>
                 </div>
               </div>
             </div>
 
             <!-- Action Buttons -->
             <div class="flex flex-wrap items-center gap-3 pt-2">
-              <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases" target="_blank" rel="noopener noreferrer"
+              <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer"
                 class="accent-btn px-6 py-3 rounded-xl text-sm flex items-center gap-2">
                 <i data-lucide="download" class="w-4 h-4"></i>
-                Download Latest Release
+                Releases Page
               </a>
 
               <a href="https://github.com/IJUST-Apps/JustUninstallApps" target="_blank" rel="noopener noreferrer"
@@ -463,24 +482,33 @@
               </a>
 
               <button type="button" id="toggleReleaseNotesBtn"
-                class="px-4 py-3 rounded-xl text-xs font-mono flex items-center gap-1.5 border transition-colors"
+                aria-expanded="false" aria-controls="releaseNotesDrawer"
+                class="px-4 py-3 rounded-xl text-xs font-mono flex items-center gap-1.5 border transition-colors cursor-pointer"
                 style="border-color: var(--border-color); color: var(--text-secondary);">
                 <i data-lucide="info" class="w-3.5 h-3.5" style="color: var(--accent);"></i>
-                <span>Quick Info</span>
+                <span>Release &amp; Repo Notes</span>
               </button>
             </div>
 
             <!-- Collapsible Quick Info Drawer -->
-            <div id="releaseNotesDrawer" class="hidden p-4 rounded-2xl theme-elevated text-xs font-mono space-y-1.5" style="color: var(--text-secondary);">
-              <div class="flex justify-between">
+            <div id="releaseNotesDrawer" class="hidden p-4 rounded-2xl theme-elevated text-xs font-mono space-y-2" style="color: var(--text-secondary);">
+              <div class="flex flex-wrap justify-between gap-2">
                 <span>Repository:</span>
-                <span style="color: var(--text-primary);">IJUST-Apps/JustUninstallApps</span>
+                <a href="https://github.com/IJUST-Apps/JustUninstallApps" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-80" style="color: var(--text-primary);">github.com/IJUST-Apps/JustUninstallApps</a>
               </div>
-              <div class="flex justify-between">
+              <div class="flex flex-wrap justify-between gap-2">
+                <span>Releases URL:</span>
+                <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-80" style="color: var(--text-primary);">github.com/IJUST-Apps/JustUninstallApps/releases/</a>
+              </div>
+              <div class="flex flex-wrap justify-between gap-2">
                 <span>License:</span>
                 <span style="color: var(--text-primary);">GNU General Public License v3.0</span>
               </div>
-              <div class="flex justify-between">
+              <div class="flex flex-wrap justify-between gap-2">
+                <span>Note if no binary is attached yet:</span>
+                <span style="color: var(--text-primary);">Check the Source Code &amp; README tab on GitHub for build/download instructions.</span>
+              </div>
+              <div class="flex flex-wrap justify-between gap-2">
                 <span>Telemetry / Ads / Bundled Offers:</span>
                 <span class="text-emerald-400 font-semibold">NONE (0%)</span>
               </div>
@@ -564,7 +592,7 @@
             </div>
             <h3 class="font-display font-bold text-xl">UcontrolStartupApps</h3>
             <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">
-              Take full control over Windows boot entries, scheduled startup tasks, and hidden background launchers in one click.
+              Take full control over system boot entries, scheduled startup tasks, and hidden background launchers in one click.
             </p>
           </div>
 
@@ -597,7 +625,7 @@
             </div>
             <h3 class="font-display font-bold text-xl font-mono">JUST ████████</h3>
             <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">
-              Next lightweight native Windows utility currently in early architecture phase. Zero telemetry, zero bloat, GPL-3.0.
+              Next lightweight native utility currently in early architecture phase. Zero telemetry, zero bloat, GPL-3.0.
             </p>
           </div>
 
@@ -628,7 +656,7 @@
           </div>
         </div>
         <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
-          <strong style="color: var(--text-primary);">We do NOT collect, track, or sell user data.</strong> Every IJUST-Apps utility runs strictly locally on your Windows machine. There are <strong style="color: var(--text-primary);">no ads, no analytics trackers, no accounts, and no bundled bloatware</strong>.
+          <strong style="color: var(--text-primary);">We do NOT collect, track, or sell user data.</strong> Every IJUST-Apps utility runs strictly locally on your machine. There are <strong style="color: var(--text-primary);">no ads, no analytics trackers, no accounts, and no bundled bloatware</strong>.
         </p>
       </div>
 
@@ -654,12 +682,12 @@
       <div class="theme-card rounded-3xl p-6 sm:p-8 space-y-6">
         <div class="max-w-2xl space-y-2">
           <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider" style="color: var(--accent);">
-            <i data-lucide="heart" class="w-3.5 h-3.5"></i>
-            Support Independent Open Source
+            <i data-lucide="rocket" class="w-3.5 h-3.5"></i>
+            Support Creating New Apps &amp; Future Updates
           </div>
-          <h2 class="font-display font-bold text-2xl sm:text-3xl tracking-tight">Keep IJUST-Apps Free &amp; Ad-Free</h2>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl tracking-tight">Support Creating New Apps &amp; Future Updates</h2>
           <p class="text-sm sm:text-base" style="color: var(--text-secondary);">
-            Every app is completely free with zero ads or paywalls. If these tools save you time, consider supporting future utilities like <span class="font-mono text-xs">JustFormat</span> and <span class="font-mono text-xs">UcontrolStartupApps</span>.
+            Your support helps fund building new open-source utilities like <span class="font-mono text-xs" style="color: var(--text-primary);">JustFormat</span>, <span class="font-mono text-xs" style="color: var(--text-primary);">UcontrolStartupApps</span>, and <span class="font-mono text-xs" style="color: var(--text-primary);">JUST ****</span>, as well as maintaining future updates for existing tools.
           </p>
         </div>
 
@@ -672,7 +700,7 @@
                 <span>Support on Ko-fi</span>
               </div>
               <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">
-                Buy a coffee to fuel ongoing development, testing, and new open-source releases.
+                Contribute on Ko-fi to help create new lightweight utilities and roll out future updates.
               </p>
             </div>
             <a href="https://ko-fi.com/ijustapps" target="_blank" rel="noopener noreferrer"
@@ -693,7 +721,7 @@
                 <span class="text-[11px] font-mono px-2 py-0.5 rounded-md accent-pill">Native SegWit</span>
               </div>
               <p class="text-xs" style="color: var(--text-secondary);">
-                Direct peer-to-peer contribution to the IJUST-Apps developer wallet:
+                Direct peer-to-peer contribution to support new app builds and future updates:
               </p>
             </div>
 
@@ -727,7 +755,7 @@
 
       <div class="flex items-center gap-5 font-mono">
         <a href="https://github.com/IJUST-Apps" target="_blank" rel="noopener noreferrer" class="hover:underline">GitHub</a>
-        <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases" target="_blank" rel="noopener noreferrer" class="hover:underline">Releases</a>
+        <a href="https://github.com/IJUST-Apps" target="_blank" rel="noopener noreferrer" class="hover:underline">All Apps</a>
         <a href="https://ko-fi.com/ijustapps" target="_blank" rel="noopener noreferrer" class="hover:underline">Ko-fi</a>
       </div>
     </div>
@@ -768,7 +796,8 @@
     const toggleReleaseNotesBtn = document.getElementById('toggleReleaseNotesBtn');
     const releaseNotesDrawer = document.getElementById('releaseNotesDrawer');
     toggleReleaseNotesBtn.addEventListener('click', () => {
-      releaseNotesDrawer.classList.toggle('hidden');
+      const isHidden = releaseNotesDrawer.classList.toggle('hidden');
+      toggleReleaseNotesBtn.setAttribute('aria-expanded', String(!isHidden));
     });
 
     // Toggle Subtle Peek Mode on Coming Soon Blurred Cards
