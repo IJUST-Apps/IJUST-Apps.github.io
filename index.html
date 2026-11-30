@@ -3,18 +3,75 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IJUST-Apps — Free, Open-Source Desktop Utilities</title>
-  <meta name="description" content="Creating free, open-source desktop apps — just the utilities you need. Zero bloatware, zero ads, zero telemetry, 100% locally executed." />
+  <title>IJUST-Apps — Free, Open-Source Desktop Utilities &amp; JustUninstallApps</title>
+  <meta name="description" content="IJUST-Apps builds free, open-source Windows utilities including JustUninstallApps—a lightweight alternative to heavy uninstallers with one-click junk cleaning, customizable themes, zero background nonsense, and 100% local GPL-3.0 execution." />
+  <meta name="keywords" content="JustUninstallApps, Just Uninstall Apps, another uninstall apps, alternative to uninstaller, uninstaller alternative, best alternative to uninstaller, windows uninstaller alternative, IJUST-Apps, windows-uninstaller, Windows uninstaller, Uninstaller, best-Uninstaller, best uninstaller, junk-remover, junk remover, temp file cleaner, open source uninstaller, GPL-3.0 utility, free desktop apps" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://ijust-apps.github.io/" />
 
-  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <!-- Open Graph tags for search and link previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ijust-apps.github.io/" />
+  <meta property="og:title" content="IJUST-Apps — JustUninstallApps &amp; Open-Source Desktop Tools" />
+  <meta property="og:description" content="Download JustUninstallApps directly or from GitHub Releases. A clean alternative to uninstaller tools with one-click junk cleaning and 100% local GPL-3.0 software." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/IJUST-Apps/JustUninstallApps/main/JustUninstallApps.png" />
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "IJUST-Apps",
+        "url": "https://ijust-apps.github.io/",
+        "sameAs": [
+          "https://github.com/IJUST-Apps",
+          "https://ko-fi.com/ijustapps"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "IJUST-Apps",
+        "url": "https://ijust-apps.github.io/",
+        "description": "Free, open-source desktop utilities by IJUST-Apps, starting with JustUninstallApps as an alternative uninstaller and junk cleaner."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "JustUninstallApps",
+        "alternateName": [
+          "Just Uninstall Apps",
+          "another uninstall apps",
+          "alternative to uninstaller",
+          "uninstaller alternative",
+          "windows-uninstaller",
+          "best-Uninstaller",
+          "junk-remover"
+        ],
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "softwareVersion": "1.0.0",
+        "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "isAccessibleForFree": true,
+        "image": "https://raw.githubusercontent.com/IJUST-Apps/JustUninstallApps/main/JustUninstallApps.png",
+        "downloadUrl": "https://github.com/IJUST-Apps/JustUninstallApps/releases/download/v1.0.0/JustUninstallApps.-.v1.0.0.zip",
+        "author": {
+          "@type": "Organization",
+          "name": "IJUST-Apps",
+          "url": "https://github.com/IJUST-Apps"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS CDN -->
+  <!-- Tailwind & Lucide icons -->
   <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Lucide Icons CDN -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <script>
@@ -47,7 +104,7 @@
   </script>
 
   <style>
-    /* CSS Custom Properties for Seamless Multi-Theme Switching */
+    /* Theme variables */
     :root,
     [data-theme="yellow-slate"] {
       --bg-primary: #090d14;
@@ -185,28 +242,24 @@
       -webkit-mask-image: radial-gradient(ellipse at top center, black 35%, transparent 80%);
     }
 
-    /* Blurred Coming Soon Effect */
+    /* Blur effect for upcoming tools */
     .classified-blur {
       filter: blur(6.5px);
       user-select: none;
       transition: filter 0.35s ease, opacity 0.35s ease;
     }
-
-    .coming-soon-card.peek-active .classified-blur {
-      filter: blur(2.2px);
-    }
   </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-yellow-400 selection:text-slate-950 relative overflow-x-hidden">
 
-  <!-- Subtle Grid & Ambient Glow Background -->
+  <!-- Background grid and glow -->
   <div class="fixed inset-0 grid-bg pointer-events-none z-0 opacity-60"></div>
   <div class="fixed -top-40 left-1/2 -translate-x-1/2 w-[680px] h-[340px] rounded-full pointer-events-none z-0 blur-3xl opacity-50" style="background: var(--glow-color);"></div>
 
-  <!-- Top Navigation Bar -->
+  <!-- Top navigation bar -->
   <header class="sticky top-0 z-40 border-b backdrop-blur-xl" style="background-color: color-mix(in srgb, var(--bg-primary) 82%, transparent); border-color: var(--border-color);">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <!-- Brand Logo (Matches Uploaded IJUST-Apps Black/Yellow/White Identity) -->
+      <!-- Brand logo -->
       <a href="#" class="flex items-center gap-2.5 group focus:outline-none">
         <div class="px-2.5 py-1 rounded-lg bg-black border border-slate-800 shadow-sm flex items-center font-display font-bold tracking-tight text-lg sm:text-xl">
           <span class="text-[#FACC15]">IJUST</span><span class="text-white">-Apps</span>
@@ -216,7 +269,7 @@
         </span>
       </a>
 
-      <!-- Quick Jump Links -->
+      <!-- Navigation links -->
       <nav class="hidden md:flex items-center gap-6 text-sm font-medium" style="color: var(--text-secondary);">
         <a href="#available" class="hover:opacity-100 transition-opacity flex items-center gap-1.5" style="color: var(--text-primary);">
           <span class="w-2 h-2 rounded-full animate-pulse" style="background-color: var(--accent);"></span>
@@ -224,10 +277,10 @@
         </a>
         <a href="#coming-soon" class="hover:underline underline-offset-4">Coming Soon</a>
         <a href="#privacy-license" class="hover:underline underline-offset-4">Privacy &amp; License</a>
-        <a href="#support" class="hover:underline underline-offset-4">Support</a>
+        <a href="#support" class="hover:underline underline-offset-4">Support IJUST-Apps</a>
       </nav>
 
-      <!-- Theme Switcher & GitHub Org Link -->
+      <!-- Theme switcher and GitHub link -->
       <div class="flex items-center gap-2">
         <div class="relative flex items-center">
           <i data-lucide="palette" class="w-4 h-4 absolute left-2.5 pointer-events-none" style="color: var(--accent);"></i>
@@ -254,15 +307,13 @@
 
   <main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-20 space-y-16">
 
-    <!-- HERO & ABOUT SECTION -->
+    <!-- Hero & About section -->
     <section class="text-center max-w-3xl mx-auto space-y-6 pt-2">
-      <!-- Brand Banner Pill -->
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium accent-pill">
         <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
         <span>OPEN-SOURCE UTILITIES &bull; ZERO BLOATWARE</span>
       </div>
 
-      <!-- High-Contrast Brand Title -->
       <div class="space-y-3">
         <div class="inline-block px-5 py-2 rounded-2xl bg-black border border-slate-800/90 shadow-xl mb-1">
           <span class="font-display font-bold text-3xl sm:text-5xl tracking-tight">
@@ -274,13 +325,12 @@
         </h1>
       </div>
 
-      <!-- Summarized About Statement -->
       <p class="text-base sm:text-lg leading-relaxed max-w-2xl mx-auto" style="color: var(--text-secondary);">
-        Creating <strong style="color: var(--text-primary);">free, open-source apps</strong> built for speed and simplicity.
+        Creating <strong style="color: var(--text-primary);">free, open-source apps</strong> built for speed and simplicity—starting with <strong style="color: var(--text-primary);">JustUninstallApps</strong>, a clean alternative to heavy uninstaller tools and leftover temp-file clutter.
         <span style="color: var(--text-primary);">No bloatware, no ads, no background resource eaters</span> — 100% locally executed software under <span class="font-mono text-sm underline decoration-dotted">GPL-3.0</span>.
       </p>
 
-      <!-- Core Principles Micro-Badges -->
+      <!-- Core specs badges -->
       <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1 text-xs font-medium">
         <span class="px-3 py-1.5 rounded-xl theme-card flex items-center gap-1.5">
           <i data-lucide="shield-check" class="w-3.5 h-3.5" style="color: var(--accent);"></i>
@@ -288,7 +338,7 @@
         </span>
         <span class="px-3 py-1.5 rounded-xl theme-card flex items-center gap-1.5">
           <i data-lucide="cpu" class="w-3.5 h-3.5" style="color: var(--accent);"></i>
-          Zero Background Services
+          Zero Background Nonsense
         </span>
         <span class="px-3 py-1.5 rounded-xl theme-card flex items-center gap-1.5">
           <i data-lucide="ban" class="w-3.5 h-3.5" style="color: var(--accent);"></i>
@@ -300,33 +350,63 @@
         </span>
       </div>
 
-      <!-- Primary Hero CTAs for Immediate Access -->
-      <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-        <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer"
-          class="accent-btn px-6 py-3.5 rounded-xl text-sm sm:text-base flex items-center gap-2 shadow-lg">
-          <i data-lucide="download" class="w-4 h-4"></i>
-          Download JustUninstallApps
-        </a>
-        <a href="https://github.com/IJUST-Apps/JustUninstallApps" target="_blank" rel="noopener noreferrer"
-          class="px-5 py-3.5 rounded-xl theme-card text-sm sm:text-base font-semibold flex items-center gap-2">
-          <i data-lucide="github" class="w-4 h-4" style="color: var(--accent);"></i>
-          GitHub Repository
-        </a>
-        <a href="#available"
-          class="px-4 py-3.5 rounded-xl theme-card text-sm sm:text-base font-semibold flex items-center gap-2">
-          <i data-lucide="layers" class="w-4 h-4" style="color: var(--accent);"></i>
-          App Details
-        </a>
+      <!-- Primary hero action buttons with split download menu -->
+      <div class="flex flex-col items-center gap-2.5 pt-2">
+        <span class="text-[11px] sm:text-xs font-mono uppercase tracking-wider px-3 py-1 rounded-full accent-pill">
+          First Drop Live &bull; Pick Your Download Route
+        </span>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 w-full">
+          <div class="relative flex flex-col items-center">
+            <button type="button" id="heroDownloadTrigger" aria-expanded="false" aria-controls="heroDownloadSplit"
+              class="accent-btn px-6 py-3.5 rounded-xl text-sm sm:text-base flex items-center gap-2.5 shadow-lg cursor-pointer">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              <span>Download JustUninstallApps</span>
+              <i id="heroDownloadChevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200"></i>
+            </button>
+
+            <div id="heroDownloadSplit"
+              class="hidden mt-2.5 w-full sm:w-auto min-w-[270px] p-1.5 rounded-2xl theme-card shadow-2xl flex flex-col sm:flex-row items-stretch sm:items-center gap-1.5 z-30"
+              style="border-color: var(--border-accent);">
+              <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/download/v1.0.0/JustUninstallApps.-.v1.0.0.zip"
+                class="accent-btn flex-1 px-4 py-2.5 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2">
+                <i data-lucide="file-archive" class="w-4 h-4 shrink-0"></i>
+                <span>Download Direct (.ZIP)</span>
+              </a>
+              <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer"
+                class="flex-1 px-4 py-2.5 rounded-xl theme-elevated hover:opacity-90 text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 transition-all">
+                <i data-lucide="github" class="w-4 h-4 shrink-0" style="color: var(--accent);"></i>
+                <span>GitHub Releases</span>
+              </a>
+            </div>
+          </div>
+
+          <a href="https://github.com/IJUST-Apps" target="_blank" rel="noopener noreferrer"
+            class="px-5 py-3.5 rounded-xl theme-card text-sm sm:text-base font-semibold flex items-center gap-2">
+            <i data-lucide="github" class="w-4 h-4" style="color: var(--accent);"></i>
+            GitHub Repository
+          </a>
+
+          <a href="#available"
+            class="px-4 py-3.5 rounded-xl theme-card text-sm sm:text-base font-semibold flex items-center gap-2">
+            <i data-lucide="layers" class="w-4 h-4" style="color: var(--accent);"></i>
+            App Details
+          </a>
+        </div>
       </div>
+
+      <p class="text-xs font-mono" style="color: var(--text-muted);">
+        Current release: JustUninstallApps v1.0.0 (first live release under IJUST-Apps; more tools are on the way).
+      </p>
     </section>
 
-    <!-- FEATURED CURRENT APP SECTION ("Available Now") -->
+    <!-- Current released app section -->
     <section id="available" class="scroll-mt-24 space-y-5">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
         <div>
           <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider mb-1" style="color: var(--accent);">
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-            Available Now &bull; Active Release
+            Available Now &bull; v1.0.0
           </div>
           <h2 class="font-display font-bold text-2xl sm:text-3xl tracking-tight">Current Released App</h2>
         </div>
@@ -337,66 +417,18 @@
         </a>
       </div>
 
-      <!-- Main App Spotlight Card -->
       <div class="theme-card rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden" style="border-color: var(--border-accent);">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 
-          <!-- Left Column: App Icon Badge (Custom High-Detail SVG Matching Uploaded icon.ico + Fallback Support) -->
+          <!-- Left column: JustUninstallApps icon -->
           <div class="lg:col-span-4 flex flex-col items-center justify-center text-center space-y-4">
             <div class="relative w-40 h-40 sm:w-48 sm:h-48 rounded-3xl p-3 bg-gradient-to-b from-slate-900 to-black border border-slate-800 shadow-2xl flex items-center justify-center animate-float">
-              <!-- If you place icon.ico or icon.png in the same GitHub folder, it loads automatically; otherwise renders the custom matching SVG badge -->
-              <img src="icon.ico" alt="JustUninstallApps Logo" class="w-full h-full object-contain rounded-2xl"
-                onerror="this.style.display='none'; document.getElementById('customUninstallerSvg').style.display='block';" />
-
-              <!-- Custom Vector Recreation of Your Yellow/Red Trash-Can Windows Uninstaller Icon -->
-              <svg id="customUninstallerSvg" style="display:none;" viewBox="0 0 220 220" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JustUninstallApps Icon">
-                <defs>
-                  <radialGradient id="bgBadge" cx="50%" cy="45%" r="50%">
-                    <stop offset="0%" stop-color="#1f2937"/>
-                    <stop offset="100%" stop-color="#05070b"/>
-                  </radialGradient>
-                  <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#fef08a"/>
-                    <stop offset="50%" stop-color="#facc15"/>
-                    <stop offset="100%" stop-color="#ca8a04"/>
-                  </linearGradient>
-                  <linearGradient id="redTile" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#ef4444"/>
-                    <stop offset="100%" stop-color="#991b1b"/>
-                  </linearGradient>
-                </defs>
-                <!-- Outer Red & Black Emblem Circle -->
-                <circle cx="110" cy="102" r="86" fill="url(#bgBadge)" stroke="#dc2626" stroke-width="8"/>
-                <circle cx="110" cy="102" r="80" fill="none" stroke="#000000" stroke-width="3"/>
-                <!-- Motion Swooshes -->
-                <path d="M44 34 C56 32, 68 40, 74 52" stroke="#facc15" stroke-width="5" stroke-linecap="round" fill="none"/>
-                <path d="M62 24 C74 24, 84 32, 88 44" stroke="#facc15" stroke-width="5" stroke-linecap="round" fill="none"/>
-                <!-- Tilted Red App Square Being Tossed -->
-                <g transform="translate(108, 66) rotate(-32)">
-                  <rect x="-28" y="-28" width="56" height="56" rx="11" fill="url(#redTile)" stroke="#fecaca" stroke-width="2"/>
-                  <rect x="-16" y="-16" width="13" height="13" rx="2.5" fill="#ffffff"/>
-                  <rect x="3" y="-16" width="13" height="13" rx="2.5" fill="#ffffff"/>
-                  <rect x="-16" y="3" width="13" height="13" rx="2.5" fill="#ffffff"/>
-                  <rect x="3" y="3" width="13" height="13" rx="2.5" fill="#ffffff"/>
-                </g>
-                <!-- Golden Trash Can Body -->
-                <path d="M64 88 L156 88 L145 154 L75 154 Z" fill="#111827" stroke="url(#goldRim)" stroke-width="6" stroke-linejoin="round"/>
-                <ellipse cx="110" cy="88" rx="48" ry="10" fill="#090d14" stroke="url(#goldRim)" stroke-width="5"/>
-                <!-- Trash Can Vertical Ribs -->
-                <line x1="90" y1="104" x2="93" y2="144" stroke="url(#goldRim)" stroke-width="5" stroke-linecap="round"/>
-                <line x1="110" y1="104" x2="110" y2="144" stroke="url(#goldRim)" stroke-width="5" stroke-linecap="round"/>
-                <line x1="130" y1="104" x2="127" y2="144" stroke="url(#goldRim)" stroke-width="5" stroke-linecap="round"/>
-                <!-- Tilted Trash Can Lid on Right -->
-                <g transform="translate(168, 125) rotate(68)">
-                  <ellipse cx="0" cy="0" rx="34" ry="8" fill="#111827" stroke="url(#goldRim)" stroke-width="5"/>
-                  <path d="M-10 -8 L-10 -15 L10 -15 L10 -8" fill="none" stroke="url(#goldRim)" stroke-width="4" stroke-linecap="round"/>
-                </g>
-                <!-- Bottom Ribbon Banner -->
-                <rect x="14" y="152" width="192" height="36" rx="12" fill="#090d14" stroke="#dc2626" stroke-width="4"/>
-                <text x="110" y="176" text-anchor="middle" font-family="Space Grotesk, Inter, sans-serif" font-weight="800" font-size="18.5" letter-spacing="-0.4">
-                  <tspan fill="#ffffff">Just</tspan><tspan fill="#facc15">Uninstall</tspan><tspan fill="#ffffff">Apps</tspan>
-                </text>
-              </svg>
+              <img
+                src="https://raw.githubusercontent.com/IJUST-Apps/JustUninstallApps/main/JustUninstallApps.png"
+                alt="JustUninstallApps Official Icon"
+                class="w-full h-full object-contain rounded-2xl"
+                onerror="if (!this.dataset.triedLocal) { this.dataset.triedLocal = '1'; this.src = 'JustUninstallApps.png'; } else { this.src = 'icon.ico'; }"
+              />
             </div>
 
             <div class="flex items-center gap-2 text-xs font-mono" style="color: var(--text-secondary);">
@@ -406,43 +438,43 @@
             </div>
           </div>
 
-          <!-- Right Column: Summary, Key Highlights, and Instant Download/Repo Buttons -->
+          <!-- Right column: App details, features, and actions -->
           <div class="lg:col-span-8 space-y-5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <h3 class="font-display font-bold text-2xl sm:text-3xl">
                 Just<span style="color: var(--accent);">Uninstall</span>Apps
               </h3>
               <span class="px-3 py-1 rounded-full text-xs font-mono font-semibold accent-pill">
-                v1.x &bull; Official Release
+                v1.0.0 &bull; First Official Release
               </span>
             </div>
 
             <p class="text-sm sm:text-base leading-relaxed" style="color: var(--text-secondary);">
-              More than just a lightweight uninstaller—built as an all-in-one instant system cleanup toolkit. Remove unwanted programs cleanly and reclaim disk space or memory in a single click, with zero background services or bloat.
+              A straightforward <strong style="color: var(--text-primary);">alternative to uninstaller</strong> bloat—built to remove unwanted Windows apps cleanly and clear leftover temporary files without background overhead.
             </p>
 
-            <!-- Feature Grid: Real Capabilities & Direct Action Tools -->
+            <!-- Feature list -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
               <div class="p-3.5 rounded-xl theme-elevated flex items-start gap-3">
                 <div class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 mt-0.5" style="background-color: var(--accent-soft); color: var(--accent);">
                   <i data-lucide="trash-2" class="w-4 h-4"></i>
                 </div>
                 <div>
-                  <div class="font-semibold">Smart App Uninstaller</div>
-                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Fast search, instant filtering, and clean removal of unwanted desktop software without leftover bloat.</div>
+                  <div class="font-semibold">Simple, Clean &amp; Efficient</div>
+                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Just select, Just Uninstall.</div>
                 </div>
               </div>
 
               <div class="p-3.5 rounded-xl theme-elevated flex items-start gap-3">
                 <div class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 mt-0.5" style="background-color: var(--accent-soft); color: var(--accent);">
-                  <i data-lucide="zap" class="w-4 h-4"></i>
+                  <i data-lucide="sparkles" class="w-4 h-4"></i>
                 </div>
                 <div>
                   <div class="font-semibold flex items-center gap-1.5">
-                    <span>1-Click Junk &amp; RAM Cleanup</span>
-                    <span class="text-[10px] font-mono px-1.5 py-0.5 rounded accent-pill">1-CLICK</span>
+                    <span>One-Click Junk Cleaner</span>
+                    <span class="text-[10px] font-mono px-1.5 py-0.5 rounded accent-pill">Clean Junk</span>
                   </div>
-                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Combines both direct action buttons in one toolkit: instant system junk/temp file purge and direct RAM memory optimization in a single click.</div>
+                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Dedicated Clean Junk button to clear leftover temporary files quickly.</div>
                 </div>
               </div>
 
@@ -451,8 +483,8 @@
                   <i data-lucide="palette" class="w-4 h-4"></i>
                 </div>
                 <div>
-                  <div class="font-semibold">Customizable Themes &amp; Modern UI</div>
-                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Clean, responsive dark/light interface with customizable color themes designed for clarity and zero clutter.</div>
+                  <div class="font-semibold">Customizable Themes</div>
+                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Switchable UI themes, because clean design shouldn't be a tradeoff.</div>
                 </div>
               </div>
 
@@ -462,51 +494,70 @@
                 </div>
                 <div>
                   <div class="font-semibold">100% Local &amp; GPL-3.0</div>
-                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Runs completely offline with zero background services, zero telemetry, and open-source transparency.</div>
+                  <div class="text-xs leading-relaxed mt-0.5" style="color: var(--text-secondary);">Runs locally on your PC with zero background nonsense, zero telemetry, and open-source GPL-3.0 freedom.</div>
                 </div>
               </div>
             </div>
 
-            <!-- Action Buttons -->
-            <div class="flex flex-wrap items-center gap-3 pt-2">
-              <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer"
-                class="accent-btn px-6 py-3 rounded-xl text-sm flex items-center gap-2">
-                <i data-lucide="download" class="w-4 h-4"></i>
-                Releases Page
-              </a>
+            <!-- App action buttons with split download option -->
+            <div class="space-y-2.5 pt-2">
+              <div class="flex flex-wrap items-center gap-3">
+                <button type="button" id="cardDownloadTrigger" aria-expanded="false" aria-controls="cardDownloadSplit"
+                  class="accent-btn px-6 py-3 rounded-xl text-sm flex items-center gap-2 cursor-pointer">
+                  <i data-lucide="download" class="w-4 h-4"></i>
+                  <span>Download JustUninstallApps</span>
+                  <i id="cardDownloadChevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200"></i>
+                </button>
 
-              <a href="https://github.com/IJUST-Apps/JustUninstallApps" target="_blank" rel="noopener noreferrer"
-                class="px-5 py-3 rounded-xl theme-elevated hover:opacity-90 text-sm font-semibold flex items-center gap-2 transition-all">
-                <i data-lucide="github" class="w-4 h-4"></i>
-                Source Code &amp; README
-              </a>
+                <a href="https://github.com/IJUST-Apps/JustUninstallApps" target="_blank" rel="noopener noreferrer"
+                  class="px-5 py-3 rounded-xl theme-elevated hover:opacity-90 text-sm font-semibold flex items-center gap-2 transition-all">
+                  <i data-lucide="github" class="w-4 h-4"></i>
+                  Source Code &amp; README
+                </a>
 
-              <button type="button" id="toggleReleaseNotesBtn"
-                aria-expanded="false" aria-controls="releaseNotesDrawer"
-                class="px-4 py-3 rounded-xl text-xs font-mono flex items-center gap-1.5 border transition-colors cursor-pointer"
-                style="border-color: var(--border-color); color: var(--text-secondary);">
-                <i data-lucide="info" class="w-3.5 h-3.5" style="color: var(--accent);"></i>
-                <span>Release &amp; Repo Notes</span>
-              </button>
+                <button type="button" id="toggleReleaseNotesBtn"
+                  aria-expanded="false" aria-controls="releaseNotesDrawer"
+                  class="px-4 py-3 rounded-xl text-xs font-mono flex items-center gap-1.5 border transition-colors cursor-pointer"
+                  style="border-color: var(--border-color); color: var(--text-secondary);">
+                  <i data-lucide="info" class="w-3.5 h-3.5" style="color: var(--accent);"></i>
+                  <span>Release &amp; Repo Notes</span>
+                </button>
+              </div>
+
+              <div id="cardDownloadSplit"
+                class="hidden w-full sm:w-auto inline-flex flex-col sm:flex-row items-stretch sm:items-center gap-2 p-2 rounded-2xl theme-elevated"
+                style="border-color: var(--border-accent);">
+                <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/download/v1.0.0/JustUninstallApps.-.v1.0.0.zip"
+                  class="accent-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2">
+                  <i data-lucide="file-archive" class="w-4 h-4 shrink-0"></i>
+                  <span>Download Direct (.ZIP)</span>
+                </a>
+                <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 transition-colors hover:opacity-90"
+                  style="background-color: var(--bg-primary); border-color: var(--border-color); color: var(--text-primary);">
+                  <i data-lucide="github" class="w-4 h-4 shrink-0" style="color: var(--accent);"></i>
+                  <span>GitHub Releases</span>
+                </a>
+              </div>
             </div>
 
-            <!-- Collapsible Quick Info Drawer -->
+            <!-- Collapsible release info drawer -->
             <div id="releaseNotesDrawer" class="hidden p-4 rounded-2xl theme-elevated text-xs font-mono space-y-2" style="color: var(--text-secondary);">
+              <div class="flex flex-wrap justify-between gap-2">
+                <span>Direct ZIP URL:</span>
+                <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/download/v1.0.0/JustUninstallApps.-.v1.0.0.zip" class="underline hover:opacity-80 break-all" style="color: var(--text-primary);">JustUninstallApps.-.v1.0.0.zip</a>
+              </div>
+              <div class="flex flex-wrap justify-between gap-2">
+                <span>GitHub Releases:</span>
+                <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-80" style="color: var(--text-primary);">github.com/IJUST-Apps/JustUninstallApps/releases/</a>
+              </div>
               <div class="flex flex-wrap justify-between gap-2">
                 <span>Repository:</span>
                 <a href="https://github.com/IJUST-Apps/JustUninstallApps" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-80" style="color: var(--text-primary);">github.com/IJUST-Apps/JustUninstallApps</a>
               </div>
               <div class="flex flex-wrap justify-between gap-2">
-                <span>Releases URL:</span>
-                <a href="https://github.com/IJUST-Apps/JustUninstallApps/releases/" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-80" style="color: var(--text-primary);">github.com/IJUST-Apps/JustUninstallApps/releases/</a>
-              </div>
-              <div class="flex flex-wrap justify-between gap-2">
                 <span>License:</span>
                 <span style="color: var(--text-primary);">GNU General Public License v3.0</span>
-              </div>
-              <div class="flex flex-wrap justify-between gap-2">
-                <span>Note if no binary is attached yet:</span>
-                <span style="color: var(--text-primary);">Check the Source Code &amp; README tab on GitHub for build/download instructions.</span>
               </div>
               <div class="flex flex-wrap justify-between gap-2">
                 <span>Telemetry / Ads / Bundled Offers:</span>
@@ -518,7 +569,7 @@
       </div>
     </section>
 
-    <!-- COMING SOON PIPELINE SECTION (3 Blurred Loading Cards) -->
+    <!-- Upcoming pipeline section -->
     <section id="coming-soon" class="scroll-mt-24 space-y-5">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
         <div>
@@ -528,21 +579,13 @@
           </div>
           <h2 class="font-display font-bold text-2xl sm:text-3xl tracking-tight">Upcoming IJUST-Apps</h2>
         </div>
-
-        <button type="button" id="peekToggleBtn"
-          class="self-start sm:self-auto px-3.5 py-2 rounded-xl theme-card text-xs font-mono flex items-center gap-2 cursor-pointer">
-          <i data-lucide="eye" class="w-3.5 h-3.5" style="color: var(--accent);"></i>
-          <span id="peekToggleLabel">Peek Blurred Previews</span>
-        </button>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-        <!-- Card 1: JustFormat -->
+        <!-- Upcoming card 1 -->
         <article class="coming-soon-card theme-card rounded-2xl p-6 relative overflow-hidden flex flex-col justify-between min-h-[250px]">
-          <!-- Shimmer Overlay -->
           <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full animate-shimmer pointer-events-none"></div>
 
-          <!-- Top Status Bar (Clear) -->
           <div class="relative z-20 flex items-center justify-between gap-2">
             <span class="px-2.5 py-1 rounded-lg text-[11px] font-mono font-semibold accent-pill flex items-center gap-1.5">
               <span class="w-1.5 h-1.5 rounded-full animate-pulse" style="background-color: var(--accent);"></span>
@@ -551,7 +594,6 @@
             <span class="text-[11px] font-mono" style="color: var(--text-muted);">SLOT #02</span>
           </div>
 
-          <!-- Blurred Content -->
           <div class="classified-blur my-5 space-y-3">
             <div class="w-11 h-11 rounded-xl flex items-center justify-center" style="background-color: var(--accent-soft); color: var(--accent);">
               <i data-lucide="hard-drive-download" class="w-5 h-5"></i>
@@ -562,7 +604,6 @@
             </p>
           </div>
 
-          <!-- Loading Progress Footer (Clear) -->
           <div class="relative z-20 space-y-1.5">
             <div class="flex justify-between text-[11px] font-mono" style="color: var(--text-secondary);">
               <span>Building module...</span>
@@ -574,7 +615,7 @@
           </div>
         </article>
 
-        <!-- Card 2: UcontrolStartupApps -->
+        <!-- Upcoming card 2 -->
         <article class="coming-soon-card theme-card rounded-2xl p-6 relative overflow-hidden flex flex-col justify-between min-h-[250px]">
           <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full animate-shimmer pointer-events-none"></div>
 
@@ -607,14 +648,14 @@
           </div>
         </article>
 
-        <!-- Card 3: JUST **** (Classified) -->
+        <!-- Upcoming card 3 -->
         <article class="coming-soon-card theme-card rounded-2xl p-6 relative overflow-hidden flex flex-col justify-between min-h-[250px]">
           <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full animate-shimmer pointer-events-none"></div>
 
           <div class="relative z-20 flex items-center justify-between gap-2">
             <span class="px-2.5 py-1 rounded-lg text-[11px] font-mono font-semibold accent-pill flex items-center gap-1.5">
               <i data-lucide="lock" class="w-3 h-3"></i>
-              LOADING &bull; JUST ****
+              LOADING &bull; JUST NEXT
             </span>
             <span class="text-[11px] font-mono" style="color: var(--text-muted);">SLOT #04</span>
           </div>
@@ -642,9 +683,8 @@
       </div>
     </section>
 
-    <!-- PRIVACY MANIFESTO & GPL-3.0 LICENSE SECTION -->
+    <!-- Privacy & GPL-3.0 section -->
     <section id="privacy-license" class="scroll-mt-24 grid grid-cols-1 md:grid-cols-2 gap-6">
-      <!-- Privacy Commitment Card -->
       <div class="theme-card rounded-2xl p-6 sm:p-7 space-y-4">
         <div class="flex items-center gap-3">
           <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: var(--accent-soft); color: var(--accent);">
@@ -660,7 +700,6 @@
         </p>
       </div>
 
-      <!-- Open Source License Card -->
       <div class="theme-card rounded-2xl p-6 sm:p-7 space-y-4">
         <div class="flex items-center gap-3">
           <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: var(--accent-soft); color: var(--accent);">
@@ -677,22 +716,22 @@
       </div>
     </section>
 
-    <!-- SUPPORT & CONTRIBUTE SECTION (Ko-fi + Bitcoin) -->
+    <!-- Support section -->
     <section id="support" class="scroll-mt-24">
       <div class="theme-card rounded-3xl p-6 sm:p-8 space-y-6">
         <div class="max-w-2xl space-y-2">
           <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider" style="color: var(--accent);">
             <i data-lucide="rocket" class="w-3.5 h-3.5"></i>
-            Support Creating New Apps &amp; Future Updates
+            Support IJUST-Apps
           </div>
-          <h2 class="font-display font-bold text-2xl sm:text-3xl tracking-tight">Support Creating New Apps &amp; Future Updates</h2>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl tracking-tight">Support IJUST-Apps</h2>
           <p class="text-sm sm:text-base" style="color: var(--text-secondary);">
-            Your support helps fund building new open-source utilities like <span class="font-mono text-xs" style="color: var(--text-primary);">JustFormat</span>, <span class="font-mono text-xs" style="color: var(--text-primary);">UcontrolStartupApps</span>, and <span class="font-mono text-xs" style="color: var(--text-primary);">JUST ****</span>, as well as maintaining future updates for existing tools.
+            Your support helps fund building new efficient open-source apps by IJUST-Apps as well as maintaining future updates for existing tools.
           </p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-          <!-- Ko-fi Support Card -->
+          <!-- Ko-fi card -->
           <div class="lg:col-span-5 p-5 rounded-2xl theme-elevated flex flex-col justify-between gap-4">
             <div class="space-y-1.5">
               <div class="flex items-center gap-2 font-display font-bold text-lg">
@@ -710,7 +749,7 @@
             </a>
           </div>
 
-          <!-- Bitcoin (BTC) Donation Card -->
+          <!-- Bitcoin card -->
           <div class="lg:col-span-7 p-5 rounded-2xl theme-elevated flex flex-col justify-between gap-4">
             <div class="space-y-1.5">
               <div class="flex items-center justify-between gap-2">
@@ -743,7 +782,7 @@
 
   </main>
 
-  <!-- Minimal Elite Footer -->
+  <!-- Footer -->
   <footer class="relative z-10 border-t py-8 px-4 sm:px-6 text-xs" style="border-color: var(--border-color); color: var(--text-secondary);">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-2.5">
@@ -755,13 +794,13 @@
 
       <div class="flex items-center gap-5 font-mono">
         <a href="https://github.com/IJUST-Apps" target="_blank" rel="noopener noreferrer" class="hover:underline">GitHub</a>
-        <a href="https://github.com/IJUST-Apps" target="_blank" rel="noopener noreferrer" class="hover:underline">All Apps</a>
+        <a href="#available" class="hover:underline">Current App</a>
         <a href="https://ko-fi.com/ijustapps" target="_blank" rel="noopener noreferrer" class="hover:underline">Ko-fi</a>
       </div>
     </div>
   </footer>
 
-  <!-- Non-Intrusive Toast Notification -->
+  <!-- Toast notification -->
   <div id="toastNotification"
     class="fixed bottom-5 right-5 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2.5 text-xs sm:text-sm font-medium"
     style="background-color: var(--bg-secondary); color: var(--text-primary); border: 1px solid var(--border-accent);">
@@ -770,13 +809,11 @@
   </div>
 
   <script>
-    // Initialize Lucide icons
+    // Render icons and set footer year
     lucide.createIcons();
-
-    // Set current year in footer
     document.getElementById('currentYear').textContent = new Date().getFullYear();
 
-    // Theme Switcher Logic (Defaults to 'yellow-slate')
+    // Theme selector state
     const themeSelector = document.getElementById('themeSelector');
     const savedTheme = localStorage.getItem('ijust-theme') || 'yellow-slate';
 
@@ -787,12 +824,29 @@
     }
 
     applyTheme(savedTheme);
+    themeSelector.addEventListener('change', (e) => applyTheme(e.target.value));
 
-    themeSelector.addEventListener('change', (e) => {
-      applyTheme(e.target.value);
-    });
+    // Toggle split download options (Direct ZIP vs. GitHub Releases)
+    function setupSplitDownload(triggerId, panelId, chevronId) {
+      const trigger = document.getElementById(triggerId);
+      const panel = document.getElementById(panelId);
+      const chevron = document.getElementById(chevronId);
 
-    // Toggle Quick Info Drawer on Featured App Card
+      if (!trigger || !panel) return;
+
+      trigger.addEventListener('click', () => {
+        const isHidden = panel.classList.toggle('hidden');
+        trigger.setAttribute('aria-expanded', String(!isHidden));
+        if (chevron) {
+          chevron.classList.toggle('rotate-180', !isHidden);
+        }
+      });
+    }
+
+    setupSplitDownload('heroDownloadTrigger', 'heroDownloadSplit', 'heroDownloadChevron');
+    setupSplitDownload('cardDownloadTrigger', 'cardDownloadSplit', 'cardDownloadChevron');
+
+    // Toggle release notes drawer
     const toggleReleaseNotesBtn = document.getElementById('toggleReleaseNotesBtn');
     const releaseNotesDrawer = document.getElementById('releaseNotesDrawer');
     toggleReleaseNotesBtn.addEventListener('click', () => {
@@ -800,21 +854,7 @@
       toggleReleaseNotesBtn.setAttribute('aria-expanded', String(!isHidden));
     });
 
-    // Toggle Subtle Peek Mode on Coming Soon Blurred Cards
-    const peekToggleBtn = document.getElementById('peekToggleBtn');
-    const peekToggleLabel = document.getElementById('peekToggleLabel');
-    const comingSoonCards = document.querySelectorAll('.coming-soon-card');
-    let isPeeking = false;
-
-    peekToggleBtn.addEventListener('click', () => {
-      isPeeking = !isPeeking;
-      comingSoonCards.forEach(card => {
-        card.classList.toggle('peek-active', isPeeking);
-      });
-      peekToggleLabel.textContent = isPeeking ? 'Restore Full Blur' : 'Peek Blurred Previews';
-    });
-
-    // Copy Bitcoin Address with Safe Fallback + Toast Feedback
+    // Copy BTC address with fallback for restricted contexts
     const copyBtcBtn = document.getElementById('copyBtcBtn');
     const copyBtcText = document.getElementById('copyBtcText');
     const btcAddress = document.getElementById('btcAddress').textContent.trim();
@@ -832,7 +872,6 @@
     }
 
     copyBtcBtn.addEventListener('click', () => {
-      // Fallback-safe copy method for all browsers and iframe environments
       const tempInput = document.createElement('textarea');
       tempInput.value = btcAddress;
       tempInput.style.position = 'fixed';
